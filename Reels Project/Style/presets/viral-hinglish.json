@@ -1,0 +1,39 @@
+{
+  "name": "viral-hinglish",
+  "description": "High-retention Reels style: tight silence cuts, punchy contrast, word-highlighted bold captions, ducked BGM.",
+  "silence_cut": {
+    "enabled": true,
+    "noise_threshold_db": -32,
+    "min_silence_duration": 0.38,
+    "padding_seconds": 0.08
+  },
+  "captions": {
+    "enabled": true,
+    "words_per_line": 3,
+    "uppercase": true,
+    "highlight_active_word": true,
+    "font_name": "Montserrat",
+    "fallback_font": "Arial Black",
+    "font_size": 76,
+    "primary_color": "&H00FFFFFF",
+    "highlight_color": "&H0000E5FF",
+    "outline_color": "&H00000000",
+    "back_color": "&H80000000",
+    "bold": true,
+    "outline": 6,
+    "shadow": 3,
+    "alignment": 2,
+    "margin_v": 340
+  },
+  "style": {
+    "eq_brightness": 0.01,
+    "eq_contrast": 1.08,
+    "eq_saturation": 1.12,
+    "vignette": false
+  },
+  "audio": {
+    "normalize_speech": true,
+    "music_volume": 0.15,
+    "music_ducking": true
+  }
+}

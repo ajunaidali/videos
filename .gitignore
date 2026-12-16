@@ -1,0 +1,17 @@
+# Python virtual environments & bytecode cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reels Project media, voice, and generated outputs
+Reels Project/Raw/
+Reels Project/Working/
+Reels Project/Export/
+Reels Project/voice/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v

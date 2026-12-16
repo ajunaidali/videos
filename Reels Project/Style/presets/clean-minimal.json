@@ -1,0 +1,39 @@
+{
+  "name": "clean-minimal",
+  "description": "Clean talking-head style: gentle silence cuts, natural color, crisp bottom-third subtitles.",
+  "silence_cut": {
+    "enabled": true,
+    "noise_threshold_db": -35,
+    "min_silence_duration": 0.55,
+    "padding_seconds": 0.12
+  },
+  "captions": {
+    "enabled": true,
+    "words_per_line": 4,
+    "uppercase": false,
+    "highlight_active_word": true,
+    "font_name": "Inter",
+    "fallback_font": "Segoe UI",
+    "font_size": 64,
+    "primary_color": "&H00FFFFFF",
+    "highlight_color": "&H007CE8FF",
+    "outline_color": "&H00111111",
+    "back_color": "&H66000000",
+    "bold": true,
+    "outline": 4,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 280
+  },
+  "style": {
+    "eq_brightness": 0.0,
+    "eq_contrast": 1.03,
+    "eq_saturation": 1.04,
+    "vignette": false
+  },
+  "audio": {
+    "normalize_speech": true,
+    "music_volume": 0.12,
+    "music_ducking": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "cinematic-warm",
+  "description": "Warm filmic Reels look: subtle contrast & saturation, soft vignette, lower captions.",
+  "silence_cut": {
+    "enabled": true,
+    "noise_threshold_db": -34,
+    "min_silence_duration": 0.60,
+    "padding_seconds": 0.14
+  },
+  "captions": {
+    "enabled": true,
+    "words_per_line": 4,
+    "uppercase": false,
+    "highlight_active_word": false,
+    "font_name": "Georgia",
+    "fallback_font": "Calibri",
+    "font_size": 60,
+    "primary_color": "&H00F4F4F4",
+    "highlight_color": "&H0055C8FF",
+    "outline_color": "&H00000000",
+    "back_color": "&H60000000",
+    "bold": false,
+    "outline": 3,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 250
+  },
+  "style": {
+    "eq_brightness": 0.01,
+    "eq_contrast": 1.10,
+    "eq_saturation": 1.14,
+    "vignette": true
+  },
+  "audio": {
+    "normalize_speech": true,
+    "music_volume": 0.18,
+    "music_ducking": true
+  }
+}

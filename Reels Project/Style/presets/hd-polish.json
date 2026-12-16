@@ -1,0 +1,43 @@
+{
+  "name": "hd-polish",
+  "description": "HD restoration & polish for pre-captioned/WhatsApp-compressed Reels: deblock, 1080p Lanczos upscale, crisp sharpen, color pop, audio mastering, smooth fades.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "fit_mode": "crop",
+    "crf": 15,
+    "preset": "slow",
+    "profile": "high",
+    "audio_bitrate": "256k",
+    "fade_in": 0.20,
+    "fade_out": 0.45
+  },
+  "silence_cut": {
+    "enabled": true,
+    "noise_threshold_db": -36,
+    "min_silence_duration": 0.45,
+    "padding_seconds": 0.12
+  },
+  "captions": {
+    "enabled": false,
+    "burn_in": false
+  },
+  "audio": {
+    "normalize_speech": true,
+    "speech_target_lufs": -14,
+    "compressor": true,
+    "highpass_hz": 70,
+    "music_enabled": false,
+    "fade_out": 0.45
+  },
+  "style": {
+    "denoise": "1.2:1.2:2.5:2.5",
+    "sharpen": "5:5:0.70:3:3:0.0",
+    "eq_brightness": 0.0,
+    "eq_contrast": 1.06,
+    "eq_saturation": 1.10,
+    "eq_gamma": 0.98,
+    "vignette": false
+  }
+}

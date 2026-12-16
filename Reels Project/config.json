@@ -1,0 +1,62 @@
+{
+  "active_preset": "viral-hinglish",
+  "paths": {
+    "raw_dir": "Raw",
+    "style_dir": "Style",
+    "export_dir": "Export",
+    "working_dir": "Working"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "fit_mode": "crop",
+    "video_codec": "libx264",
+    "crf": 18,
+    "preset": "medium",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k"
+  },
+  "silence_cut": {
+    "enabled": true,
+    "noise_threshold_db": -32,
+    "min_silence_duration": 0.45,
+    "padding_seconds": 0.10,
+    "min_segment_duration": 0.25
+  },
+  "captions": {
+    "enabled": true,
+    "model": "small",
+    "device": "auto",
+    "compute_type": "auto",
+    "language": "auto",
+    "words_per_line": 3,
+    "max_chars_per_line": 22,
+    "burn_in": true,
+    "export_srt": true,
+    "export_ass": true
+  },
+  "audio": {
+    "normalize_speech": true,
+    "speech_target_lufs": -14,
+    "music_enabled": true,
+    "music_file": "",
+    "music_volume": 0.14,
+    "music_ducking": true,
+    "sfx_on_cuts": false,
+    "sfx_file": "",
+    "sfx_volume": 0.35
+  },
+  "style": {
+    "lut_file": "",
+    "overlay_file": "",
+    "eq_brightness": 0.0,
+    "eq_contrast": 1.05,
+    "eq_saturation": 1.08,
+    "vignette": false
+  },
+  "batch": {
+    "skip_existing": true,
+    "extensions": [".mp4", ".mov", ".mkv", ".webm", ".m4v"]
+  }
+}
